@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="estilos.css">
+    <!-- Usaremos una fuente divertida de Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue:wght@700&family=Open+Sans&display=swap" rel="stylesheet">
+    <title>Suma Divertida</title>
+</head>
+<body>
+
+    <!-- Contenedor principal para centrar todo -->
+    <div class="main-container">
+        <h1 id="titulo">¡Suma UTC!</h1>
+        <p class="subtitulo">Ingresa dos números y descubre el resultado</p>
+
+        <form>
+            <div class="input-group">
+                <label>Primer número</label>
+                <input type="number" id="num1" placeholder="Ej. 5">
+            </div>
+
+            <div class="input-group">
+                <label>Segundo número</label>
+                <input type="number" id="num2" placeholder="Ej. 3">
+            </div>
+
+            <!-- Botón con estilo de burbuja -->
+            <button type="button" onclick="calcularSuma()">¡SUMAR!</button>
+        </form>
+
+        <!-- Resultado destacado -->
+        <div class="resultado-box">
+            <h2>Resultado:</h2>
+            <span id="resultado">?</span>
+        </div>
+    </div>
+
+    <script src="sumar.js"></script>
+</body>
+</html>

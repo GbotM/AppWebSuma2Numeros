@@ -1,0 +1,115 @@
+/* Fuente divertida para títulos, normal para textos */
+:root {
+    --color-fondo: #e0f7fa; /* Azul cian muy suave */
+    --color-primario: #ffca28; /* Amarillo alegre */
+    --color-secundario: #4fc3f7; /* Azul cielo */
+    --color-texto: #37474f; /* Gris oscuro, no negro puro */
+    --color-resultado: #66bb6a; /* Verde suave */
+}
+
+body {
+    font-family: 'Open Sans', sans-serif;
+    background-color: var(--color-fondo);
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+}
+
+.main-container {
+    background-color: #ffffff;
+    padding: 40px;
+    border-radius: 20px; /* Bordes muy redondeados */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.1); /* Sombra suave */
+    text-align: center;
+    max-width: 350px;
+    width: 100%;
+    border: 4px solid var(--color-secundario); /* Borde de juguete */
+}
+
+#titulo {
+    font-family: 'Comic Neue', cursive;
+    color: var(--color-texto);
+    font-size: 40px;
+    margin: 0 0 10px 0;
+    text-shadow: 2px 2px 0px #fff, 4px 4px 0px rgba(0,0,0,0.1); /* Sombra de texto divertida */
+}
+
+.subtitulo {
+    color: #78909c;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.input-group {
+    text-align: left;
+    margin-bottom: 15px;
+}
+
+label {
+    font-weight: bold;
+    color: var(--color-texto);
+    margin-left: 5px;
+    font-size: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 15px;
+    margin-top: 5px;
+    border: 3px solid #e0e0e0;
+    border-radius: 15px; /* Inputs muy redondeados */
+    font-size: 18px;
+    box-sizing: border-box; /* Para que el padding no cambie el ancho */
+    transition: border-color 0.3s;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--color-primario); /* Borde amarillo al escribir */
+}
+
+button {
+    width: 100%;
+    padding: 15px;
+    background-color: var(--color-primario);
+    color: var(--color-texto);
+    border: none;
+    border-radius: 15px;
+    cursor: pointer;
+    font-family: 'Comic Neue', cursive; /* Fuente divertida en el botón */
+    font-size: 22px;
+    margin-top: 20px;
+    box-shadow: 0 5px 0 #fbc02d; /* Efecto 3D en el botón */
+    transition: transform 0.1s, box-shadow 0.1s;
+}
+
+button:hover {
+    background-color: #ffb300;
+}
+
+button:active {
+    transform: translateY(4px); /* El botón "se hunde" al hacer clic */
+    box-shadow: 0 1px 0 #fbc02d;
+}
+
+.resultado-box {
+    margin-top: 30px;
+    background-color: var(--color-resultado);
+    padding: 15px;
+    border-radius: 15px;
+    color: white;
+}
+
+.resultado-box h2 {
+    margin: 0;
+    font-size: 18px;
+    font-weight: normal;
+}
+
+#resultado {
+    font-size: 36px;
+    font-weight: bold;
+    font-family: Comic Neue, cursive;
+}
